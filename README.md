@@ -1,4 +1,10 @@
 # Synchronous FIFO Design and Verification
+## Live Project Dashboard
+
+Explore the interactive FIFO demonstration and
+verification results:
+
+[Open FIFO Verification Dashboard](https://anupambhardwaj2912.github.io/-verilog-fifo-design-verification/dashboard/)
 
 ## Project Overview
 
