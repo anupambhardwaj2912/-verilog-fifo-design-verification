@@ -157,6 +157,6 @@ Through this project, I gained practical experience with:
 
 ## Author
 
-Electronics and Communication Engineering Graduate
+ANUPAM BHARDWAJ
 
 **Project:** Synchronous FIFO Design and Verification
