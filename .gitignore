@@ -1,0 +1,23 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Cocotb and simulation build files
+sim_build/
+results.xml
+
+# Generated simulation executable
+simulation/fifo_test
+
+# macOS system files
+.DS_Store
+
+# VS Code workspace settings
+.vscode/
+
+# Generated output files
+*.out

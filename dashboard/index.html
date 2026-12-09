@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FIFO Verification Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>FIFO Verification Dashboard</h1>
+        <p>RTL Design & Functional Verification</p>
+    </header>
+
+    <main>
+        <section class="report">
+            <h2>Simulation Results</h2>
+            <p id="report-status">Loading verification report...</p>
+
+            <div class="metrics">
+                <div class="metric">
+                    <h3>Total Cycles</h3>
+                    <p id="cycles">--</p>
+                </div>
+
+                <div class="metric">
+                    <h3>Successful Writes</h3>
+                    <p id="writes">--</p>
+                </div>
+
+                <div class="metric">
+                    <h3>Successful Reads</h3>
+                    <p id="reads">--</p>
+                </div>
+
+                <div class="metric">
+                    <h3>Rejected Operations</h3>
+                    <p id="rejected">--</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="simulator">
+            <h2>Interactive FIFO Simulator</h2>
+            <p>Enter a value between 0 and 255.</p>
+
+            <input
+                type="number"
+                id="data-input"
+                min="0"
+                max="255"
+                value="25"
+            >
+
+            <div class="controls">
+                <button id="write-btn">Write</button>
+                <button id="read-btn">Read</button>
+                <button id="reset-btn">Reset</button>
+            </div>
+
+            <h3>FIFO Memory</h3>
+            <div id="fifo-memory"></div>
+
+            <div class="status">
+                <p>Occupancy: <span id="occupancy">0 / 8</span></p>
+                <p>Full: <span id="full-status">NO</span></p>
+                <p>Empty: <span id="empty-status">YES</span></p>
+                <p>Last Read: <span id="last-read">None</span></p>
+            </div>
+
+            <h3>Operation Log</h3>
+            <ul id="operation-log"></ul>
+        </section>
+
+        <footer>
+            <p>
+                Built using Verilog, Icarus Verilog,
+                Python and Cocotb.
+            </p>
+            <p>Educational FIFO demonstration — not a live hardware simulator.</p>
+        </footer>
+    </main>
+</body>
+</html>

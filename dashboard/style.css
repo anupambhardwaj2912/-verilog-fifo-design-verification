@@ -1,0 +1,170 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101827;
+    color: #e5e7eb;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+header h1 {
+    font-size: 30px;
+    color: #60a5fa;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #9ca3af;
+}
+
+main {
+    max-width: 1000px;
+    margin: auto;
+}
+
+section {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    border: 1px solid #334155;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #93c5fd;
+}
+
+h3 {
+    margin: 15px 0;
+}
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.metric {
+    background: #0f172a;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.metric h3 {
+    font-size: 13px;
+    color: #9ca3af;
+}
+
+.metric p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #60a5fa;
+}
+
+input {
+    padding: 12px;
+    width: 180px;
+    border-radius: 6px;
+    border: 1px solid #475569;
+    background: #0f172a;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    padding: 12px 22px;
+    margin: 10px 5px 10px 0;
+    border: none;
+    border-radius: 6px;
+    background: #2563eb;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#reset-btn {
+    background: #dc2626;
+}
+
+#fifo-memory {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.memory-slot {
+    background: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    padding: 18px;
+    text-align: center;
+}
+
+.memory-slot strong {
+    display: block;
+    font-size: 20px;
+    color: #60a5fa;
+    margin-top: 8px;
+}
+
+.memory-slot small {
+    color: #9ca3af;
+}
+
+.status {
+    background: #0f172a;
+    padding: 15px;
+    border-radius: 8px;
+    line-height: 2;
+    margin-top: 20px;
+}
+
+#operation-log {
+    padding-left: 25px;
+    line-height: 1.8;
+    color: #cbd5e1;
+}
+
+#report-status {
+    color: #4ade80;
+    font-weight: bold;
+}
+
+footer {
+    text-align: center;
+    color: #9ca3af;
+    font-size: 13px;
+    padding: 20px;
+}
+
+@media (max-width: 650px) {
+    .metrics {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #fifo-memory {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    body {
+        padding: 12px;
+    }
+}
