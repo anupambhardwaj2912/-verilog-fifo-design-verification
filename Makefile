@@ -2,7 +2,7 @@
 SIM = icarus
 TOPLEVEL_LANG = verilog
 
-VERILOG_SOURCES = $(PWD)/rtl/fifo.v
+VERILOG_SOURCES = $(PWD)/mutations/fifo_m01.v
 
 TOPLEVEL = fifo
 COCOTB_TEST_MODULES = test_fifo
