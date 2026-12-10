@@ -3,10 +3,11 @@
     "randomized_test": "PASS",
     "seed": 42,
     "total_cycles": 200,
-    "successful_writes": 96,
+    "successful_writes": 98,
     "successful_reads": 90,
-    "rejected_writes": 6,
+    "rejected_writes": 4,
     "rejected_reads": 9,
-    "final_occupancy": 6,
-    "fifo_depth": 8
+    "final_occupancy": 8,
+    "fifo_depth": 10,
+    "data_width": 16
 }

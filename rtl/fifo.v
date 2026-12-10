@@ -15,8 +15,11 @@ module fifo #(
 
     reg [DATA_WIDTH-1:0] mem [0:DEPTH-1];
 
-    reg [$clog2(DEPTH)-1:0] wr_ptr;
-    reg [$clog2(DEPTH)-1:0] rd_ptr;
+    // Pointer width: minimum of 1 bit
+    localparam PTR_WIDTH = (DEPTH <= 1) ? 1 : $clog2(DEPTH);
+
+    reg [PTR_WIDTH-1:0] wr_ptr;
+    reg [PTR_WIDTH-1:0] rd_ptr;
 
     reg [$clog2(DEPTH+1)-1:0] count;
 
